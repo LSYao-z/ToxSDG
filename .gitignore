@@ -1,0 +1,43 @@
+# Large processed data (download from the external link, see the folder READMEs)
+# Track: graph bin files + folder READMEs; ignore: the npz embedding files
+data/processed/*
+!data/processed/*.bin
+!data/processed/*_embeddings/
+data/processed/*_embeddings/*
+!data/processed/*_embeddings/README.md
+
+# Prediction outputs (training checkpoints ARE tracked: output_model/)
+result/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter / misc
+.ipynb_checkpoints/
+*.log
+runs/
+
+# Temporary working files
+*.clean
+
+# Large PDB structure files (download from the external link, see the folder READMEs)
+# Track: the folder READMEs; ignore: the PDB files themselves
+data/raw/*_structures/*
+!data/raw/*_structures/README.md

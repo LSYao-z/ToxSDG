@@ -1,0 +1,44 @@
+# ToxSDG — exact environment of the authors (Windows + CUDA 11.8)
+#
+# These are the exact package versions used to run the experiments
+# reported in the paper. For a simpler installation use requirements.txt;
+# use this file when you want to reproduce the results bit-for-bit.
+#
+# Create the environment:
+#   conda env create -f environment.yml
+#   conda activate toxsdg
+#
+# Note: torch / dgl are CUDA 11.8 builds. On a non-GPU machine,
+# replace them with the CPU builds of the same versions.
+name: toxsdg
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - prody=2.5.0
+  - pip:
+      # Deep learning stack (CUDA 11.8)
+      - torch==2.1.2+cu118
+      - torchvision==0.16.2+cu118
+      - torchaudio==2.1.2+cu118
+      - dgl==2.2.1+cu118
+      - transformers==4.48.1
+      - tokenizers==0.21.4
+
+      # Structure / biology
+      - biopandas==0.5.1
+      - biopython==1.87
+
+      # Data & metrics (numpy 1.x is required by torch 2.1)
+      - numpy==1.26.4
+      - pandas==2.3.3
+      - scikit-learn==1.7.2
+      - scipy==1.15.3
+
+      # Utilities
+      - tqdm==4.67.3
+      - matplotlib==3.10.8
+      - tensorboard==2.20.0

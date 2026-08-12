@@ -1,0 +1,24 @@
+# ToxSDG dependencies
+# Quick start: pip install -r requirements.txt
+
+# To reproduce the EXACT environment used in the paper (all package versions pinned), create the conda environment from environment.yml instead: conda env create -f environment.yml && conda activate toxsdg
+
+# Core deep learning. GPU users: the default PyPI wheels of torch>=2.1 and dgl>=2.1 ship with CUDA support (see README for CUDA-specific install commands matching the authors' environment).
+torch>=2.1
+dgl>=2.1
+transformers>=4.40
+
+# Structure / biology
+biopandas>=0.4.0
+prody>=2.4.0
+
+# Data & metrics
+# numpy<2 is required for compatibility with torch 2.1.x / dgl 2.x
+numpy>=1.24,<2
+pandas>=1.5
+scikit-learn>=1.1
+
+# Utilities
+tqdm>=4.60
+matplotlib>=3.5
+tensorboard>=2.10
