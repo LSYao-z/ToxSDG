@@ -1,15 +1,3 @@
-"""
-predict.py
-Run ToxSDG inference on an independent test set.
-
-Loads a trained checkpoint (best_model.pth), predicts toxicity
-probabilities for each test peptide, saves results to
-result/<run>/predictions.csv, and (if labels are present) reports
-full classification metrics.
-
-Model definitions are shared with train.py via code/model.py.
-"""
-
 import os
 
 import numpy as np

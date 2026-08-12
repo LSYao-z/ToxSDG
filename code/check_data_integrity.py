@@ -1,17 +1,3 @@
-"""
-check_data_integrity.py
-Verify that all raw and processed data files are consistent.
-
-Checks:
-    1. CSV vs FASTA: same sequences, same order
-    2. CSV vs PDB structures: one PDB per sequence
-    3. CSV vs NPZ embeddings: one NPZ per sequence
-    4. Heterogeneous graph file exists
-
-Usage (from the repository root):
-    python code/check_data_integrity.py
-"""
-
 import os
 import sys
 

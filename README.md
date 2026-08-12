@@ -33,10 +33,10 @@ ToxSDG/
 | `train_sequence.fasta` / `test_sequence.fasta` | `data/raw/` | **Included** — in the repository |
 | `train_graph.bin` / `test_graph.bin` | `data/processed/` | **Included** — in the repository (can also be regenerated with `code/preprocess_graph.py`) |
 | `best_model.pth` | `output_model/` | **Included** — in the repository |
-| `train_structures/` (3,846 PDB files) | `data/raw/train_structures/` | **Download** — [Google Drive](https://drive.google.com/drive/folders/14Ja-VcoD6NWYq6kIiDqFlb6PwB1pt_L4?usp=drive_link) |
-| `test_structures/` (546 PDB files) | `data/raw/test_structures/` | **Download** — [Google Drive](https://drive.google.com/drive/folders/1JkKvaG3DdJWaDIJBpS2zUSPg6xMa6dF3?usp=drive_link) |
-| `train_embeddings/` (3,846 npz files) | `data/processed/train_embeddings/` | **Download** — [Google Drive](https://drive.google.com/drive/folders/1jqRyOQ4KmU-qZOCJVh0XzSBzLeIBF3GO?usp=drive_link), or generate with `code/preprocess_embeddings.py` |
-| `test_embeddings/` (546 npz files) | `data/processed/test_embeddings/` | **Download** — [Google Drive](https://drive.google.com/drive/folders/1mgxMLWFwb-bM1YsuTfO5NS9oZ3hgYeQX?usp=drive_link), or generate with `code/preprocess_embeddings.py` |
+| `train_structures/` (3,846 PDB files) | `data/raw/train_structures/` | **Download** — [GitHub Releases](https://github.com/LSYao-z/ToxSDG/releases/download/v1.0/train_structures.zip) |
+| `test_structures/` (546 PDB files) | `data/raw/test_structures/` | **Download** — [GitHub Releases](https://github.com/LSYao-z/ToxSDG/releases/download/v1.0/test_structures.zip) |
+| `train_embeddings/` (3,846 npz files) | `data/processed/train_embeddings/` | **Download** — [GitHub Releases](https://github.com/LSYao-z/ToxSDG/releases/download/v1.0/train_embeddings.zip), or generate with `code/preprocess_embeddings.py` |
+| `test_embeddings/` (546 npz files) | `data/processed/test_embeddings/` | **Download** — [GitHub Releases](https://github.com/LSYao-z/ToxSDG/releases/download/v1.0/test_embeddings.zip), or generate with `code/preprocess_embeddings.py` |
 
 Download the datasets marked **Download** and extract them into the corresponding directories (each dataset folder contains a README with its download link), then verify that everything is in place:
 

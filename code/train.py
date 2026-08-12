@@ -1,17 +1,3 @@
-"""
-train.py
-Train the ToxSDG model (R-GAT with Jumping-Knowledge, ESM2-3B features).
-
-Pipeline:
-    1. Load heterogeneous peptide graphs (data/processed/train_graph.bin)
-    2. Stratified split: 90% train / 10% validation
-    3. Train with BCEWithLogitsLoss, AdamW, ReduceLROnPlateau
-    4. Save the best checkpoint (by validation MCC) to
-       output_model/<run>/best_model.pth
-
-Model definitions are shared with predict.py via code/model.py.
-"""
-
 import os
 import csv
 import time

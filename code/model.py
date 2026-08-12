@@ -1,20 +1,3 @@
-"""
-ToxSDG model definitions (shared by train.py and predict.py).
-
-Model architecture (as described in the ToxSDG paper):
-    1. Input layer: LayerNorm + Linear -> hidden_dim
-    2. R-GAT layers x4: relation-specific attention over 'distance' and
-       'correlation' edge types (multi-head, flattened)
-    3. Jumping-Knowledge (JK) concatenation: h0 || h1 || h2 || h3 || h4
-    4. Graph-level readout: mean pooling over residue nodes
-    5. MLP classifier (funnel-shaped), outputs logits (no sigmoid;
-       used with BCEWithLogitsLoss)
-
-All module definitions are taken verbatim from the original train.py /
-predict.py so that checkpoints trained with the original scripts remain
-compatible.
-"""
-
 import torch
 import torch.nn as nn
 import dgl

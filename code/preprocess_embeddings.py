@@ -1,23 +1,3 @@
-"""
-preprocess_embeddings.py
-Generate ESM2 residue embeddings for all peptides.
-
-For each peptide:
-    1. Read the structure from data/raw/<split>_structures/<seq>.pdb
-    2. Recover the residue sequence from PDB atoms
-    3. Encode it with ESM2 (facebook/esm2_t36_3B_UR50D) to obtain
-       residue-level embeddings (hidden states of the last layer)
-    4. Save node features as <seq>.npz
-
-The heterogeneous graph files (train_graph.bin / test_graph.bin) are
-generated separately by preprocess_graph.py; run that script AFTER this
-one to produce the complete processed datasets.
-
-Output layout (data/processed/):
-    train_embeddings/  <- <seq>.npz
-    test_embeddings/   <- <seq>.npz
-"""
-
 import os
 
 import numpy as np
